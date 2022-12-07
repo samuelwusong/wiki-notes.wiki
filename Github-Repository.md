@@ -33,8 +33,11 @@ git push --mirror git@github.com:samuelwusong/Account-Mananagement.git
 ```
 ## Mirror a repository with a Github token
 1. [Create a personal access token](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token#creating-a-personal-access-token)
+2. Run the following clone command with user name and token
+```
 git clone --bare https://swu_mcloud:personal-access-token@github.com/MI-CAF/whi-caf-didh-services.git
 cd whi-caf-didh-services.git
 git lfs fetch --all
 git push --mirror https://github.com/samuelwusong/caf-didh-services.git
-
+```
+3. Use the HTTPS link of the repository to clone it in Eclipse. Use the user name and personal token to access it as well
