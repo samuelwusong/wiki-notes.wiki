@@ -25,9 +25,10 @@ git commit -m "initial check in"
 git push origin main
 ```
 ## Mirror a repository
+```
 git clone --bare https://github.com/form3tech-oss/interview-accountapi.git
 cd interview-accountapi.git
 git lfs fetch --all
 git push --mirror git@github.com:samuelwusong/Account-Mananagement.git
-
+```
 
